@@ -1,6 +1,6 @@
 {
  "player": "ReynRule",
- "lastWave": 2838611,
+ "lastWave": 2838623,
  "hours": {
   "2026-12-01T13": {
    "count": 172,
@@ -95,8 +95,8 @@
    "gain": 700
   },
   "2026-12-02T12": {
-   "count": 16,
-   "gain": 64
+   "count": 19,
+   "gain": 76
   }
  },
  "season": {
@@ -168,5 +168,5 @@
    "total": 11
   }
  ],
- "updated": 1796180712690
+ "updated": 1796180774690
 }
